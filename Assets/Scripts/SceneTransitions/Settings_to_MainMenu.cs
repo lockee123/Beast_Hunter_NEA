@@ -1,0 +1,17 @@
+using UnityEngine;
+
+public class Settings_to_MainMenu : MonoBehaviour
+{
+    private string sceneName = "BaseOpenWorld";
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        UnityEngine.SceneManagement.SceneManager.LoadScene(sceneName);
+    }
+}

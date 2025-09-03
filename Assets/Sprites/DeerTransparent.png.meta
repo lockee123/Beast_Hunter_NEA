@@ -1,0 +1,435 @@
+fileFormatVersion: 2
+guid: 5d871cb68670ce24195d759d8dfc6775
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7144654494905918253
+    second: DeerTransparent_0
+  - first:
+      213: 8986571035422799245
+    second: DeerTransparent_1
+  - first:
+      213: 6055101397552474468
+    second: DeerTransparent_2
+  - first:
+      213: 4388322124648484912
+    second: DeerTransparent_3
+  - first:
+      213: -4023096250569273226
+    second: DeerTransparent_4
+  - first:
+      213: -8806100908718853179
+    second: DeerTransparent_5
+  - first:
+      213: -5159382987556693612
+    second: DeerTransparent_6
+  - first:
+      213: -5792610212592853910
+    second: DeerTransparent_7
+  - first:
+      213: -6504195601492911164
+    second: DeerTransparent_8
+  - first:
+      213: -6006033946620561372
+    second: DeerTransparent_9
+  - first:
+      213: -508007704064008473
+    second: DeerTransparent_10
+  - first:
+      213: -3479663147536699208
+    second: DeerTransparent_11
+  - first:
+      213: -9125792796280512843
+    second: DeerTransparent_12
+  - first:
+      213: -2685782366058112433
+    second: DeerTransparent_13
+  - first:
+      213: -8429472186196750603
+    second: DeerTransparent_14
+  - first:
+      213: 5349595415565035443
+    second: DeerTransparent_15
+  - first:
+      213: 2562740918491623298
+    second: DeerTransparent_16
+  - first:
+      213: -6144997398996444012
+    second: DeerTransparent_17
+  - first:
+      213: 8619441099983555798
+    second: DeerTransparent_18
+  - first:
+      213: -8127369622115020490
+    second: DeerTransparent_19
+  - first:
+      213: -4383161083117684128
+    second: DeerTransparent_20
+  - first:
+      213: 7860521548295545627
+    second: DeerTransparent_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DeerTransparent_
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 2348
+        width: 366
+        height: 610
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 470be8d56861c8c409ddb59799b3a685
+      internalID: 1645514491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerTransparent_2
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 2368
+        width: 323
+        height: 590
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 056897955f89fe747a71877ff66ee93b
+      internalID: 2013841313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerTransparent_3
+      rect:
+        serializedVersion: 2
+        x: 2554
+        y: 2381
+        width: 406
+        height: 569
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf622264ca71078479ac2ba28e0fc969
+      internalID: 2110399843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerTransparent_4
+      rect:
+        serializedVersion: 2
+        x: 3140
+        y: 2348
+        width: 363
+        height: 594
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6d29cb12d427014bb5b709793d3e236
+      internalID: 93419651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerTransparent_6
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 1576
+        width: 417
+        height: 667
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4f9dd5ffcf3ffd448b20b6d1e79174d
+      internalID: -20920266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerTransparent_8
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 1550
+        width: 374
+        height: 652
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a694a536efdfbf948a477468be8555e9
+      internalID: -244793697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerTransparent_7
+      rect:
+        serializedVersion: 2
+        x: 2988
+        y: 1560
+        width: 358
+        height: 648
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9bdaec1d7ec2294bb64d6ac26b24757
+      internalID: 856624982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerTransparent_14
+      rect:
+        serializedVersion: 2
+        x: 2293
+        y: 734
+        width: 429
+        height: 588
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6f593ef55d7cd747886b657b361cfae
+      internalID: 395870043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerTransparent_5
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 34
+        width: 454
+        height: 601
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a3a6daf5b6ed3b438c90309bdb43717
+      internalID: -1436165711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeerTransparent_21
+      rect:
+        serializedVersion: 2
+        x: 2940
+        y: 34
+        width: 506
+        height: 554
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5757f0eac7032c4468acf5e326a6feb5
+      internalID: -628568831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 765f65483809f614d8fa2f4bd0dfad46
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DeerTransparent_: 1645514491
+      DeerTransparent_11: -520626284
+      DeerTransparent_12: -372638010
+      DeerTransparent_13: -1187929571
+      DeerTransparent_14: 395870043
+      DeerTransparent_15: -1048460188
+      DeerTransparent_17: -1304399880
+      DeerTransparent_18: -2125112497
+      DeerTransparent_19: 1016815885
+      DeerTransparent_2: 2013841313
+      DeerTransparent_20: 1614059264
+      DeerTransparent_21: -628568831
+      DeerTransparent_3: 2110399843
+      DeerTransparent_4: 93419651
+      DeerTransparent_5: -1436165711
+      DeerTransparent_6: -20920266
+      DeerTransparent_7: 856624982
+      DeerTransparent_8: -244793697
+      DeerTransparent_9: 1979994298
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

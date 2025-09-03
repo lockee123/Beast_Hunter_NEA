@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfff9142f25704842a87f3b11b26bee2, type: 3}
+  m_Name: Grumpling
+  m_EditorClassIdentifier: 
+  beastName: Grumpling
+  beastSprite: {fileID: -4195649162758491093, guid: 60beccb521110cf40be533c702156072, type: 3}
+  beastIdleAnimation: {fileID: 9100000, guid: 268cd23adee6be34e993ca841b81ac31, type: 2}
+  SoundAffect: {fileID: 8300000, guid: e0df2b75bdf115f4fa6649f78dad0d75, type: 3}
+  health: 5
+  level: 2
+  move1: Peck
+  move2: Flap
+  move3: Scratch
+  move4: CockADoodleDoo

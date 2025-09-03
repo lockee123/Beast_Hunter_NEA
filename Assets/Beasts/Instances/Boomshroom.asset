@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfff9142f25704842a87f3b11b26bee2, type: 3}
+  m_Name: Boomshroom
+  m_EditorClassIdentifier: 
+  beastName: Boomshroom
+  beastSprite: {fileID: -17488973, guid: be4adecc10265f8489f1aea4e141ec35, type: 3}
+  beastIdleAnimation: {fileID: 9100000, guid: abe15f46306d1f24f85356775dadde17, type: 2}
+  SoundAffect: {fileID: 0}
+  health: 5
+  level: 2
+  move1: Gas
+  move2: Boom
+  move3: Spores
+  move4: Infection
