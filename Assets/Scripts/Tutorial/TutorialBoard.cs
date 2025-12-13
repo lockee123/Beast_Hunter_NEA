@@ -1,5 +1,7 @@
 ﻿using UnityEngine;
 using TMPro;
+using System.Collections;
+using Unity.Cinemachine;
 
 public class TutorialBoard : MonoBehaviour
 {
@@ -11,7 +13,6 @@ public class TutorialBoard : MonoBehaviour
     private int currentIndex = -1; // -1 means "basic message"
     private bool playerNearby = false;
     private bool isActive = false;
-
     void Start()
     {
         // Show the basic message at the start
@@ -77,4 +78,5 @@ public class TutorialBoard : MonoBehaviour
             }
         }
     }
+
 }

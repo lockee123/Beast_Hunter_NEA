@@ -18,7 +18,7 @@ MonoBehaviour:
   SoundAffect: {fileID: 8300000, guid: 32a44248793842b42a5e03ee587d01fe, type: 3}
   health: 10
   level: 1
-  move1: Flap
-  move2: Fangs
-  move3: Shriek
-  move4: Tornado
+  move1: {fileID: 11400000, guid: fd194fcf16741e044b1be1162dc351ec, type: 2}
+  move2: {fileID: 11400000, guid: e3ad1efc0d026bc42adcdde5734398be, type: 2}
+  move3: {fileID: 11400000, guid: 8a2c8b051fe4f174188ba896cc3a5754, type: 2}
+  move4: {fileID: 11400000, guid: e40c6bf53d5e93443b117a5315624c56, type: 2}

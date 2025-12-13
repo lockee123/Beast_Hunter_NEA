@@ -1,34 +1,47 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.SceneManagement;
+using TMPro;
 
 public class RandomBeastSpawner : MonoBehaviour
 {
-    public BeastData[] beastList;
+    [SerializeField] private BeastList beastList;
+    [SerializeField] private TMP_Text beastText;
+    public static BeastInstance enemyBeastInstance;
 
-    public static BeastData selectedBeast;
-    
     private bool playerNearby = false;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    //Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        // Pick a random beast when the spawner is created
-        int randomIndex = Random.Range(0, beastList.Length); 
-        selectedBeast = beastList[randomIndex];;
-        BeastData beastData = selectedBeast;
+        //Pick a random beast when the spawner is created
+        int randomIndex = Random.Range(0, beastList.commonBeastList.Count);
         
+        enemyBeastInstance = new BeastInstance(beastList.commonBeastList[randomIndex]);
+
         // Initialize health from data
-        int currentHealth = beastData.health;
+        int currentHealth = enemyBeastInstance.health;
 
         // Apply visuals if components exist
         var sr = GetComponent<SpriteRenderer>();
-        if (sr != null && beastData.beastSprite != null)
-            sr.sprite = beastData.beastSprite;
+        if (sr != null && enemyBeastInstance.beastSprite != null)
+        {
+            sr.sprite = enemyBeastInstance.beastSprite;
+        }
 
         var anim = GetComponent<Animator>();
-        if (anim != null && beastData.beastIdleAnimation != null)
-            anim.runtimeAnimatorController = beastData.beastIdleAnimation;
+        if (anim != null && enemyBeastInstance.beastIdleAnimation != null)
+        {
+        anim.runtimeAnimatorController = enemyBeastInstance.beastIdleAnimation;
+        
+        // Set beast name text
+        if (beastText != null)
+        {
+            var offset = new Vector3(0, sr.bounds.size.y, 0);
+            beastText.transform.position = transform.position + offset;
+            beastText.text = enemyBeastInstance.Name;
+        }
     }
+}
 
     // Update is called once per frame
     void Update()
@@ -37,7 +50,20 @@ public class RandomBeastSpawner : MonoBehaviour
         {
             float playerX = GameObject.FindWithTag("Player").transform.position.x;
             float playerY = GameObject.FindWithTag("Player").transform.position.y;
+
+            BeastTeam playerTeam = GameObject.FindWithTag("Player").GetComponent<BeastTeam>();
+
+            BeastTeamManager.Instance.RegisterPlayerTeam(playerTeam);
+
+            GameObject playerObject = GameObject.FindWithTag("Player");
             
+            SpriteRenderer playerSR = playerObject.GetComponent<SpriteRenderer>();
+            
+            if (playerObject != null)
+            {
+                playerSR.enabled = false;
+            }
+
             // Transition to battle scene
             SceneManager.LoadScene("BattleScene");
             

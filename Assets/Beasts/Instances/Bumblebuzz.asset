@@ -18,7 +18,7 @@ MonoBehaviour:
   SoundAffect: {fileID: 8300000, guid: 50576b4f36b6b514fa366361772423de, type: 3}
   health: 20
   level: 2
-  move1: Sting
-  move2: Buzz
-  move3: Pollinate
-  move4: Hive
+  move1: {fileID: 11400000, guid: 009edcdd289de554990f91c6deb005ec, type: 2}
+  move2: {fileID: 11400000, guid: 1147c217030f7294cafbfdcd6b6d23a5, type: 2}
+  move3: {fileID: 11400000, guid: c07290f405dd038448690fb22b98e1f9, type: 2}
+  move4: {fileID: 11400000, guid: 56b620cd83527df459fb68a8077a6fc5, type: 2}

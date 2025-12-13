@@ -9,9 +9,9 @@ public class BeastData : ScriptableObject
     public AudioClip SoundAffect;
     public int health;
     public int level;
-    public string move1;
-    public string move2;
-    public string move3;
-    public string move4;
+    public MoveData move1;
+    public MoveData move2;
+    public MoveData move3;
+    public MoveData move4;
 
 }

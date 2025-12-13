@@ -18,7 +18,7 @@ MonoBehaviour:
   SoundAffect: {fileID: 8300000, guid: 103015574f9a6a54290e6d8ef41a5a64, type: 3}
   health: 25
   level: 1
-  move1: Splat
-  move2: Splooge
-  move3: Bounce
-  move4: Melt
+  move1: {fileID: 11400000, guid: 24297eae80dd5dc4a894cb34f5be6acf, type: 2}
+  move2: {fileID: 11400000, guid: 4394a416a497b174ebe0754c5203ed3f, type: 2}
+  move3: {fileID: 11400000, guid: 17545e9f3042c964e98f2a6d21b75706, type: 2}
+  move4: {fileID: 11400000, guid: 4136ff5f73824364eba65f7eee17b36b, type: 2}

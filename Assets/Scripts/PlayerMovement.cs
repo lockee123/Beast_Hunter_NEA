@@ -1,3 +1,4 @@
+using UnityEditor;
 using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour
@@ -9,6 +10,14 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private SpriteRenderer spriteRenderer; // SpriteRenderer on SpriteHolder
 
     [SerializeField] private Animator playerAnimator; // Animation component on Player
+
+
+
+    private void Start()
+    {
+        BeastTeam playerTeam = GetComponent<BeastTeam>();
+        BeastTeamManager.Instance.RegisterPlayerTeam(playerTeam);
+    }
 
     void FixedUpdate()
     {
